@@ -1,0 +1,54 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter Notebook ────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ── Virtual Environments ─────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Dataset / Data Files ─────────────────────────────────
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+data/
+
+# ── Model Artifacts ──────────────────────────────────────
+*.pkl
+*.pickle
+*.joblib
+models/
+
+# ── OS & Editor ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── EDA / Script Output ──────────────────────────────────
+output/
+
+# ── Logs & Temp ──────────────────────────────────────────
+*.log
+*.tmp
+*.bak
